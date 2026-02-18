@@ -25,4 +25,4 @@ setup(  name = "Package Scanner",
         version = "1.0",
         description = "Package Scanner",
         options = {"build_exe": build_exe_options},
-        executables = [Executable("Package Scanner.py",base = base, icon="icon.ico")])
+        executables = [Executable("package_scanner.py", base=base, icon="icon.ico")])

@@ -1,0 +1,20 @@
+# Ruff linting configuration for Package_scanner
+line-length = 100
+
+[lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "UP",  # pyupgrade
+]
+ignore = [
+    "E501",  # line too long (handled by formatter)
+    "F401",  # unused imports (tkinter wildcard import is intentional)
+    "F403",  # wildcard imports (tkinter convention)
+    "F405",  # may be from wildcard import
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["S101"]  # allow assert in tests
